@@ -1,16 +1,18 @@
-package org.example
+package cm.exer_1
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 fun main() {
-    val name = "Kotlin"
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    println("Hello, " + name + "!")
+    // a) Using IntArray constructor
+    val quadA = IntArray(50) { i -> (i + 1) * (i + 1) }
+    println("a) IntArray:")
+    println(quadA.joinToString(", "))
 
-    for (i in 1..5) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        println("i = $i")
-    }
+    // b) Using a range and map()
+    val quadB = (1..50).map { it * it }
+    println("\nb) Range and map():")
+    println(quadB.joinToString(", "))
+
+    // c) Using Array constructor
+    val quadC = Array(50) { i -> (i + 1) * (i + 1) }
+    println("\nc) Array constructor:")
+    println(quadC.joinToString(", "))
 }
